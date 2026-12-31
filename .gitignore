@@ -1,0 +1,14 @@
+/local.deps.edn
+/.cpcache/
+/target/
+/.clj-kondo/
+/.lsp/
+
+# elm build state. elmast.js is COMMITTED on purpose: it is portable
+# JavaScript compiled from resources/elmast/src, not a host-specific binary,
+# so a consumer needs only node. Regenerate with dev/build-helper.sh; a
+# ^:toolchain test rebuilds and compares when elm is available.
+elm-stuff/
+
+# nREPL writes this when a session is spawned in the project.
+.nrepl-port

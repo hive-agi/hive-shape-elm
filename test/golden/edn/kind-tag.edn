@@ -1,0 +1,7 @@
+{:custom-type :elm/custom-type,
+ :destructuring :elm/destructuring,
+ :function :elm/fn,
+ :infix :elm/infix,
+ :nonsense :elm/unknown,
+ :port :elm/port,
+ :type-alias :elm/type-alias}

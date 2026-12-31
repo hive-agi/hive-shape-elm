@@ -1,0 +1,69 @@
+{:source
+ "/home/charlie/.elm/0.19.2/packages/stil4m/elm-syntax/7.3.9/src/Elm/Syntax",
+ :package "stil4m/elm-syntax 7.3.9",
+ :types 10,
+ :tags 67,
+ :vocab
+ {"Declaration"
+  ["FunctionDeclaration"
+   "AliasDeclaration"
+   "CustomTypeDeclaration"
+   "PortDeclaration"
+   "InfixDeclaration"
+   "Destructuring"],
+  "Exposing" ["All" "Explicit"],
+  "Expression"
+  ["UnitExpr"
+   "Application"
+   "OperatorApplication"
+   "FunctionOrValue"
+   "IfBlock"
+   "PrefixOperator"
+   "Operator"
+   "Integer"
+   "Hex"
+   "Floatable"
+   "Negation"
+   "Literal"
+   "CharLiteral"
+   "TupledExpression"
+   "ParenthesizedExpression"
+   "LetExpression"
+   "CaseExpression"
+   "LambdaExpression"
+   "RecordExpr"
+   "ListExpr"
+   "RecordAccess"
+   "RecordAccessFunction"
+   "RecordUpdateExpression"
+   "GLSLExpression"],
+  "InfixDirection" ["Left" "Right" "Non"],
+  "LetDeclaration" ["LetFunction" "LetDestructuring"],
+  "Module" ["NormalModule" "PortModule" "EffectModule"],
+  "Node" ["Node"],
+  "Pattern"
+  ["AllPattern"
+   "UnitPattern"
+   "CharPattern"
+   "StringPattern"
+   "IntPattern"
+   "HexPattern"
+   "FloatPattern"
+   "TuplePattern"
+   "RecordPattern"
+   "UnConsPattern"
+   "ListPattern"
+   "VarPattern"
+   "NamedPattern"
+   "AsPattern"
+   "ParenthesizedPattern"],
+  "TopLevelExpose"
+  ["InfixExpose" "FunctionExpose" "TypeOrAliasExpose" "TypeExpose"],
+  "TypeAnnotation"
+  ["GenericType"
+   "Typed"
+   "Unit"
+   "Tupled"
+   "Record"
+   "GenericRecord"
+   "FunctionTypeAnnotation"]}}

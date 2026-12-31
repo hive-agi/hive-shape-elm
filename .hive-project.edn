@@ -1,0 +1,6 @@
+{:project-id  "hive-shape-elm"
+ :parent      "hive"
+ :description "The Elm LangTier for hive-shape: elm-syntax AST, elm-format as oracle"
+ :license     "LicenseRef-MITNC-1.1"
+ :language    :clojure 
+ :carto {:source-roots ["dev" "resources" "src" "test"]}}

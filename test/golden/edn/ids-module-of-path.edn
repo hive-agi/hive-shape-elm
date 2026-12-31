@@ -1,0 +1,5 @@
+{:dot-prefixed "Store",
+ :nested "Store.Null",
+ :no-source-dir "Store",
+ :other-source-dir "Store",
+ :top "Store"}

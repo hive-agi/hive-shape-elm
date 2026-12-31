@@ -1,0 +1,12 @@
+{:addon/id           "hive.shape.elm"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-shape-elm.elm-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.shape"}
+ :addon/requires-capabilities #{:shape/lang-tiers}
+ :addon/capabilities #{:shape/lang-tier :health-reporting}
+ :addon/description  "The Elm language tier: a form vocabulary derived from stil4m/elm-syntax's own type declarations, malli value objects and an elm-format-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-elm"
+ ;; The manifest enum is :beta | :dormant | :experimental | :stable.
+ :addon/maturity :experimental
+ :addon/trust-class :foss}

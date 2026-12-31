@@ -1,0 +1,4 @@
+{:blank-module "/save",
+ :nested-module "Store.Null/save",
+ :plain "Store/save",
+ :type "Store/Store"}

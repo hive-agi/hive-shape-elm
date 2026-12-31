@@ -1,0 +1,12 @@
+{:alias "type alias Pair a =\n    ( a, a )",
+ :custom
+ "type T\n    = A\n    | B\n        Int\n        { x : Int\n        , y : Int\n        }",
+ :fn "add : Int -> Int -> Int\nadd a b =\n    a + b",
+ :fn-documented
+ "{-| Doc.\n-}\nf =\n    let\n        y =\n            2\n    in\n    y",
+ :fn-multi-line-signature
+ "g :\n    { a : Int\n    , b : Int\n    }\n    -> Int\ng r =\n    r.a",
+ :fn-no-signature "zero =\n    0",
+ :missing-body nil,
+ :port "port send : String -> Cmd msg",
+ :unmodelled nil}

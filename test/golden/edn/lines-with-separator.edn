@@ -1,0 +1,5 @@
+{:blank-before-only [2 4],
+ :none-after [1 1],
+ :one-blank-after [1 2],
+ :single-line [1 1],
+ :two-blank-after [1 3]}
