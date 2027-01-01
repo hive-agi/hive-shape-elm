@@ -1,5 +1,14 @@
 # hive-shape-elm
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-shape-elm.svg)](https://clojars.org/io.github.hive-agi/hive-shape-elm)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-shape-elm)](https://cljdoc.org/d/io.github.hive-agi/hive-shape-elm/CURRENT)
+[![CI](https://github.com/hive-agi/hive-shape-elm/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-shape-elm/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 The **Elm language tier** for [hive-shape](https://github.com/hive-agi/hive-shape): a form vocabulary
 derived from `stil4m/elm-syntax`'s own type declarations, malli value objects,
 and a renderer verified against `elm-format` as an oracle.
